@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Kalkulator Listrik &amp; Intent</string>
+
+    <!-- MainActivity -->
+    <string name="main_badge">MODUL 5 • ANDROID INTENT</string>
+    <string name="main_title">Portal Intent &amp; Listrik PLN</string>
+    <string name="main_subtitle">Demonstrasi Explicit Intent dan Implicit Intent dengan aplikasi Kalkulator Tagihan Listrik &amp; Konsumsi Daya.</string>
+    <string name="section_navigation">Menu Navigasi</string>
+
+    <string name="btn_to_second_title">Halaman Informasi</string>
+    <string name="btn_to_second_desc">Explicit Intent menuju SecondActivity</string>
+
+    <string name="btn_open_browser_title">Cek Info Tarif PLN</string>
+    <string name="btn_open_browser_desc">Implicit Intent membuka browser ke informasi tarif</string>
+
+    <string name="btn_to_calculator_title">Kalkulator Tagihan Listrik</string>
+    <string name="btn_to_calculator_desc">Explicit Intent menuju ElectricityCalculatorActivity</string>
+
+    <string name="browser_url">https://web.pln.co.id/pelanggan/tarif-tenaga-listrik</string>
+    <string name="browser_error">Tidak ada aplikasi browser yang tersedia.</string>
+
+    <!-- SecondActivity -->
+    <string name="second_badge">EXPLICIT INTENT</string>
+    <string name="second_title">Tentang Android Intent &amp; PLN</string>
+    <string name="second_subtitle">Anda berhasil berpindah dari MainActivity ke SecondActivity menggunakan Explicit Intent.</string>
+    <string name="second_explicit_title">1. Explicit Intent</string>
+    <string name="second_explicit_body">Digunakan untuk berpindah antar Activity di dalam aplikasi yang sama dengan menyebutkan kelas tujuan secara langsung (contoh: MainActivity ke SecondActivity atau ElectricityCalculatorActivity).</string>
+    <string name="second_implicit_title">2. Implicit Intent</string>
+    <string name="second_implicit_body">Digunakan untuk meminta sistem Android menjalankan aksi tertentu (seperti Intent.ACTION_VIEW) tanpa menentukan aplikasi spesifik, misalnya membuka halaman tarif listrik PLN di browser.</string>
+    <string name="second_formula_title">3. Rumus Konsumsi Daya &amp; Biaya</string>
+    <string name="second_formula_body">Energi (kWh) = (Daya Watt × Jumlah Unit × Jam/Hari) / 1000. Biaya Bulanan = Total kWh Harian × 30 hari × Tarif per kWh sesuai golongan daya (900 VA, 1300 VA, 2200 VA, dll.).</string>
+    <string name="btn_back_home">Kembali ke Beranda</string>
+
+    <!-- ElectricityCalculatorActivity -->
+    <string name="calc_badge">PLN PASCABAYAR / TOKEN</string>
+    <string name="calc_title">Kalkulator Tagihan Listrik</string>
+    <string name="calc_subtitle">Hitung konsumsi kWh dan estimasi biaya listrik harian maupun bulanan dari perangkat elektronik Anda.</string>
+
+    <string name="label_tariff_group">Golongan Tarif Daya</string>
+    <string name="hint_tariff_per_kwh">Tarif per kWh (Rp)</string>
+    <string name="label_presets">Preset Cepat Alat Rumah Tangga</string>
+
+    <string name="hint_device_name">Nama Perangkat (opsional)</string>
+    <string name="hint_power_watt">Daya Alat (Watt)</string>
+    <string name="hint_unit_count">Jumlah Unit</string>
+    <string name="hint_hours_per_day">Lama Pemakaian / Hari (Jam)</string>
+
+    <string name="btn_add_device">+ Tambah ke Daftar</string>
+    <string name="btn_calculate">Hitung Tagihan</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="label_device_list">Daftar Perangkat Aktif</string>
+    <string name="empty_device_list">Belum ada perangkat ditambahkan. Anda bisa langsung tekan Hitung Tagihan atau tambah beberapa perangkat sekaligus.</string>
+
+    <string name="result_monthly_cost_label">Estimasi Biaya Bulanan (30 Hari)</string>
+    <string name="result_daily_cost_label">Biaya Harian</string>
+    <string name="result_daily_kwh_label">Konsumsi Harian</string>
+    <string name="result_monthly_kwh_label">Konsumsi Bulanan</string>
+    <string name="result_placeholder">Pilih golongan daya dan masukkan data perangkat untuk melihat estimasi tagihan listrik.</string>
+
+    <string name="error_empty_input">Harap isi daya (Watt), jumlah unit, lama pemakaian, dan tarif per kWh.</string>
+    <string name="error_invalid_input">Nilai daya, unit, jam (maks 24), dan tarif harus valid dan lebih dari 0.</string>
+</resources>

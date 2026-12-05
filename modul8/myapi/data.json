@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "namaPelanggan": "Budi Santoso",
+    "perangkat": "Laptop ASUS ROG Strix",
+    "keluhan": "Overheat dan kipas berisik saat gaming",
+    "statusServis": "Dikerjakan"
+  },
+  {
+    "id": 2,
+    "namaPelanggan": "Siti Aminah",
+    "perangkat": "iPhone 13",
+    "keluhan": "Baterai cepat habis (Battery Health 72%)",
+    "statusServis": "Menunggu"
+  },
+  {
+    "id": 3,
+    "namaPelanggan": "Rizky Pratama",
+    "perangkat": "MacBook Air M1",
+    "keluhan": "Ganti thermal paste & pembersihan debu",
+    "statusServis": "Selesai"
+  },
+  {
+    "id": 4,
+    "namaPelanggan": "Dewi Lestari",
+    "perangkat": "Samsung Galaxy S22",
+    "keluhan": "Port USB-C longgar tidak bisa fast charging",
+    "statusServis": "Menunggu"
+  },
+  {
+    "id": 5,
+    "namaPelanggan": "Okeeee",
+    "perangkat": "iPhone 15",
+    "keluhan": "Ganti Baterai",
+    "statusServis": "Selesai"
+  }
+]

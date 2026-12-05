@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/layout_fragment_dynamic_note.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/layout/fragment_dynamic_note.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_note_add.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_note_add.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/xml_backup_rules.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/layout_fragment_second.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/layout/fragment_second.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/anim_slide_in_left.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_map.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_schedule.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_schedule.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_place.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_place.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_arrow_forward.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/anim_slide_out_left.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/layout_fragment_third.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/layout/fragment_third.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/anim_slide_in_right.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_checklist.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_checklist.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/layout_fragment_first.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/layout/fragment_first.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/anim_slide_out_right.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_bg_badge_pill.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/bg_badge_pill.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_delete.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/layout_activity_main.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.fragmentandroidxapp-debug-42:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.fragmentandroidxapp-main-44:/drawable/ic_launcher_foreground.xml"
+    }
+]

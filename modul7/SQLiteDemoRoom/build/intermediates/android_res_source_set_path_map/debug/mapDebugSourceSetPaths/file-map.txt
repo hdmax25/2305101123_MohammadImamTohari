@@ -1,0 +1,8 @@
+com.example.modul7.SQLiteDemoRoom-pngs-0 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\build\generated\res\pngs\debug
+com.example.modul7.SQLiteDemoRoom-updated_navigation_xml-1 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\build\generated\updated_navigation_xml\debug
+com.example.modul7.SQLiteDemoRoom-packageDebugResources-2 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.modul7.SQLiteDemoRoom-packageDebugResources-3 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.modul7.SQLiteDemoRoom-debug-4 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.modul7.SQLiteDemoRoom-debug-5 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\src\debug\res
+com.example.modul7.SQLiteDemoRoom-main-6 Z:\praktikum_pemogramaanbergerak\2305101123_MohammadImamTohari\modul7\SQLiteDemoRoom\src\main\res
+gradleHome-0 C:\Users\mimam\.gradle

@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">DompetKu</string>
+    <string name="app_subtitle">Pencatat Keuangan Harian</string>
+
+    <!-- Summary Card -->
+    <string name="label_total_saldo">Total Saldo</string>
+    <string name="label_total_pemasukan">Pemasukan</string>
+    <string name="label_total_pengeluaran">Pengeluaran</string>
+    <string name="default_rupiah">Rp 0</string>
+
+    <!-- Form Input -->
+    <string name="form_title">Tambah Transaksi</string>
+    <string name="hint_judul">Judul transaksi (cth: Makan Siang)</string>
+    <string name="hint_nominal">Nominal (Rp)</string>
+    <string name="hint_kategori">Kategori</string>
+    <string name="hint_tanggal">Tanggal</string>
+    <string name="label_tipe">Tipe Transaksi</string>
+    <string name="tipe_pemasukan">Pemasukan</string>
+    <string name="tipe_pengeluaran">Pengeluaran</string>
+    <string name="btn_simpan">Simpan Transaksi</string>
+
+    <!-- List & Item -->
+    <string name="list_title">Riwayat Transaksi</string>
+    <string name="empty_state">Belum ada transaksi.\nYuk catat pemasukan atau pengeluaran pertamamu!</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_hapus">Hapus</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_edit_title">Edit Transaksi</string>
+    <string name="dialog_delete_title">Hapus Transaksi</string>
+    <string name="dialog_delete_message">Apakah Anda yakin ingin menghapus transaksi "%1$s"?</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_update">Simpan Perubahan</string>
+    <string name="btn_ya_hapus">Ya, Hapus</string>
+
+    <!-- Validation & Toast Messages -->
+    <string name="err_judul_kosong">Judul transaksi tidak boleh kosong!</string>
+    <string name="err_nominal_kosong">Nominal harus diisi dengan angka lebih dari 0!</string>
+    <string name="err_kategori_kosong">Kategori harus dipilih atau diisi!</string>
+    <string name="err_tanggal_kosong">Tanggal tidak boleh kosong!</string>
+    <string name="msg_insert_success">Transaksi berhasil disimpan</string>
+    <string name="msg_insert_failed">Gagal menyimpan transaksi</string>
+    <string name="msg_update_success">Transaksi berhasil diperbarui</string>
+    <string name="msg_delete_success">Transaksi berhasil dihapus</string>
+
+    <!-- Categories -->
+    <string-array name="kategori_transaksi">
+        <item>Makan &amp; Minum</item>
+        <item>Transportasi</item>
+        <item>Gaji</item>
+        <item>Uang Saku</item>
+        <item>Belanja</item>
+        <item>Tagihan</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>

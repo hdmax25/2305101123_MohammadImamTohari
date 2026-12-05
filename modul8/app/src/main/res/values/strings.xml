@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MyWebServiceApp</string>
+    <string name="header_title">Antrean Servis Gadget</string>
+    <string name="header_subtitle">Kelola antrean servis laptop &amp; HP via REST API</string>
+    <string name="form_title">Tambah Tiket Servis</string>
+
+    <string name="hint_nama_pelanggan">Nama Pelanggan (mis. Budi Santoso)</string>
+    <string name="hint_perangkat">Perangkat (mis. Laptop ASUS / iPhone 13)</string>
+    <string name="hint_keluhan">Keluhan Kerusakan</string>
+    <string name="hint_status_servis">Status (Menunggu / Dikerjakan / Selesai)</string>
+
+    <string name="btn_kirim_data">Kirim Data</string>
+    <string name="btn_ambil_data">Ambil Data</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_hapus">Hapus</string>
+
+    <string name="status_default">Siap terhubung ke REST API. Tekan "Ambil Data" untuk memuat antrean.</string>
+    <string name="status_loading">Menghubungi server…</string>
+    <string name="list_title">Daftar Antrean Servis</string>
+    <string name="empty_list">Belum ada antrean servis. Silakan tambah atau tekan Ambil Data.</string>
+
+    <string name="label_pelanggan_format">Pelanggan: %1$s</string>
+    <string name="label_keluhan_format">Keluhan: %1$s</string>
+
+    <string name="err_field_kosong">Semua field (Pelanggan, Perangkat, Keluhan, Status) wajib diisi!</string>
+    <string name="err_koneksi_format">Gagal terhubung ke server: %1$s</string>
+    <string name="err_http_format">Error %1$d: %2$s</string>
+
+    <string name="dialog_edit_title">Edit Data Servis</string>
+    <string name="dialog_edit_simpan">Simpan</string>
+    <string name="dialog_batal">Batal</string>
+    <string name="dialog_hapus_title">Hapus Antrean Servis</string>
+    <string name="dialog_hapus_pesan">Yakin ingin menghapus antrean servis "%1$s" milik %2$s?</string>
+    <string name="dialog_hapus_ya">Hapus</string>
+</resources>

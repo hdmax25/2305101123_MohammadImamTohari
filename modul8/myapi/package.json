@@ -1,0 +1,20 @@
+{
+  "name": "myapi",
+  "version": "1.0.0",
+  "description": "RESTful API Sistem Antrean & Servis Gadget/Laptop untuk MyWebServiceApp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "servis-gadget",
+    "android"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

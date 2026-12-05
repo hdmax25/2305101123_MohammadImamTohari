@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyWebServiceApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/servis_primary</item>
+        <item name="colorPrimaryVariant">@color/servis_primary_dark</item>
+        <item name="colorSecondary">@color/servis_secondary</item>
+        <item name="android:statusBarColor">@color/servis_primary_dark</item>
+    </style>
+
+    <style name="Theme.MyWebServiceApp" parent="Base.Theme.MyWebServiceApp" />
+</resources>

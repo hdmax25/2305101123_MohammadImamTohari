@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- PLN Electric Blue & Amber Accent Palette -->
+    <color name="primary">#FF0284C7</color>
+    <color name="primary_dark">#FF0369A1</color>
+    <color name="primary_container">#FFE0F2FE</color>
+    <color name="on_primary_container">#FF0C4A6E</color>
+
+    <color name="secondary">#FF0F766E</color>
+    <color name="secondary_container">#FFCCFBF1</color>
+    <color name="on_secondary_container">#FF134E4A</color>
+
+    <color name="tertiary">#FFD97706</color>
+    <color name="tertiary_container">#FFFEF3C7</color>
+    <color name="on_tertiary_container">#FF78350F</color>
+
+    <color name="surface_bg">#FFF4F7FB</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="text_primary">#FF0F172A</color>
+    <color name="text_secondary">#FF475569</color>
+    <color name="divider">#FFE2E8F0</color>
+
+    <!-- Usage Status Colors -->
+    <color name="usage_hemat">#FF16A34A</color>
+    <color name="usage_hemat_bg">#FFDCFCE7</color>
+    <color name="usage_normal">#FF0284C7</color>
+    <color name="usage_normal_bg">#FFE0F2FE</color>
+    <color name="usage_warning">#FFD97706</color>
+    <color name="usage_warning_bg">#FFFEF3C7</color>
+    <color name="usage_boros">#FFDC2626</color>
+    <color name="usage_boros_bg">#FFFEE2E2</color>
+</resources>
